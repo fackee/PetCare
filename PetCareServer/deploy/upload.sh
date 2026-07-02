@@ -1,0 +1,1 @@
+scp  -i ~/.ssh/hy_prod_fd -r target/quarkus-app root@47.111.83.225:/home/app/petcare/
